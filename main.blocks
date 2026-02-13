@@ -1,0 +1,37 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id=",]3G;:,u/6x,VU^Yci0T">list</variable><variable id="Zr{1kZUN;/E$k!Aa*vGy">myImage</variable></variables><block type="pxt-on-start" id=",$FJtC`2j^-$W!{T)2]@" x="-516" y="-4"><statement name="HANDLER"><block type="function_call" id="5YSI_UMRVEv~^WPuNGmq"><mutation name="SetDicePattern" functionid="dyl3L/wTIU!7V]:D5uZm"></mutation><next><block type="function_call" id="gUd2#Ind|-Qc7-~x?92^"><mutation name="RollDice" functionid="3Ov5lXKJ?MOLIegb!f]G"></mutation></block></next></block></statement></block><block type="device_gesture_event" id="GgR-AV`|w=8h}rUY:1sw" x="-224" y="10"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="function_call" id="N;sRf}?0o$62l=V*!ra."><mutation name="RollDice" functionid="3Ov5lXKJ?MOLIegb!f]G"></mutation></block></statement></block><block type="function_definition" id="Q*w]+T(3wL=/0[/U|^7i" x="0" y="0"><mutation name="RollDice" functionid="3Ov5lXKJ?MOLIegb!f]G"></mutation><field name="function_name">RollDice</field><statement name="STACK"><block type="device_show_image_offset" id="EAW~UP?%)}9$oZh,eI:X"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="lists_index_get" id="5*r0(Mn;6nG`jAE21v;u"><value name="LIST"><block type="variables_get" id="vb9p5s8V_[22bh2Hpv|d"><field name="VAR" id=",]3G;:,u/6x,VU^Yci0T">list</field></block></value><value name="INDEX"><shadow type="math_number" id="soFDCMI$X~mElYlu-WXu"><field name="NUM">0</field></shadow><block type="device_random" id="bkijRRJ03qt/J#lXk)UE"><value name="min"><shadow type="math_number" id="9gbE$8ULk+|8xzP;~0Th"><field name="NUM">0</field></shadow></value><value name="limit"><shadow type="math_number" id="T2nh!1[X4,W)*=82P:I6"><field name="NUM">5</field></shadow></value></block></value></block></value><value name="offset"><shadow type="math_number" id="=E]-{H58?`S5w#zGu09~"><field name="NUM">0</field></shadow></value><value name="interval"><shadow type="math_number" id="i`|y;jKaGj9#ThzI[M^^"><field name="NUM">400</field></shadow></value></block></statement></block><block type="function_definition" id="aYPqg4*SKGi6.uSd|MBr" x="-325" y="182"><mutation name="SetDicePattern" functionid="dyl3L/wTIU!7V]:D5uZm"></mutation><field name="function_name">SetDicePattern</field><statement name="STACK"><block type="variables_set" id="lGBk4DCWTHMZ,wZM/Mh="><field name="VAR" id=",]3G;:,u/6x,VU^Yci0T">list</field><value name="VALUE"><block type="lists_create_with" id="{M5;QrB8o[,l+]Tl^xxb" inline="false"><mutation items="6" horizontalafter="3"></mutation><value name="ADD0"><block type="device_build_image" id="NLLdA`wF$O6ZeE+tW8b8"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field></block></value><value name="ADD1"><block type="device_build_image" id="P)1]CsOAIcha@Y4/OmN="><field name="LEDS">`
+        . . . . . 
+        . . . # . 
+        . . . . . 
+        . # . . . 
+        . . . . .
+        `</field></block></value><value name="ADD2"><block type="device_build_image" id="aIZ(H:W!O02`$^3edYe0"><field name="LEDS">`
+        . . . . . 
+        . . . # . 
+        . . # . . 
+        . # . . . 
+        . . . . .
+        `</field></block></value><value name="ADD3"><block type="device_build_image" id="}6Hd;D~a2ye.p)LT0u(k"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . . . . 
+        . # . # . 
+        . . . . .
+        `</field></block></value><value name="ADD4"><block type="device_build_image" id=".SvK@_G^W@jHGq0]9DzD"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . . # . . 
+        . # . # . 
+        . . . . .
+        `</field></block></value><value name="ADD5"><block type="device_build_image" id="w4lS`uxHGQl2Djc@8;LL"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . # . # . 
+        . # . # . 
+        . . . . .
+        `</field></block></value></block></value></block></statement></block></xml>
